@@ -1,0 +1,6 @@
+{
+    "name": "EightBallCricket.Runtime",
+    "rootNamespace": "EightBallCricket",
+    "references": ["UnityEngine.UI"],
+    "autoReferenced": true
+}
