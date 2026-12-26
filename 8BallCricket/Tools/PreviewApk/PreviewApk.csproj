@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk.WebAssembly">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <LangVersion>9.0</LangVersion>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <NoWarn>CS0649;CS0067;CS0169;CS0414;CS0660;CS0661;IL2026;IL2067;IL2070;IL2072;IL2075;IL2080;IL2104;IL2111</NoWarn>
+    <InvariantGlobalization>true</InvariantGlobalization>
+    <PublishTrimmed>true</PublishTrimmed>
+    <TrimMode>full</TrimMode>
+    <CompressionEnabled>false</CompressionEnabled>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../../Assets/_Project/Scripts/**/*.cs" LinkBase="Game" />
+    <Compile Include="../HeadlessCheck/Unity*Shim.cs" LinkBase="Shim" />
+    <!-- The shim calls Awake/Update/LateUpdate by reflection. -->
+    <TrimmerRootAssembly Include="PreviewApk" />
+  </ItemGroup>
+</Project>

@@ -43,6 +43,7 @@ Assets/_Project/
   Editor/                    ProjectConfigurator
   Tests/EditMode/            unit tests
 Tools/HeadlessCheck/         runs the game code without Unity (see Testing)
+Tools/PreviewApk/            builds the preview APK
 ```
 
 ## Scene hierarchy
@@ -106,6 +107,12 @@ balance problems. It does not test Unity itself, rendering, or a device.
 - [ ] WIDE and NO BALL add a run without using up a ball
 - [ ] The match ends on reaching the target, after 8 legal balls, or at 3 wickets
 - [ ] On the phone: steady 60 fps, HUD clear of the notch
+
+## Preview APK (no Unity needed)
+
+`Tools/PreviewApk/build.sh` packages the same game scripts as an Android app, `Builds/8BallCricket-preview.apk`.
+The C# runs as WebAssembly inside a WebView and three.js does the drawing. It is for trying the gameplay on a phone;
+the real game is the Unity build. `node test.js <apk> <dir>` plays a match from the APK's files in Chromium.
 
 ## Known limits of Phase 1
 

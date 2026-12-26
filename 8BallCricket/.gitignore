@@ -20,3 +20,4 @@
 .idea/
 /Tools/**/bin/
 /Tools/**/obj/
+/Tools/**/*.keystore
