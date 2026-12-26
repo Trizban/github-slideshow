@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c05bfdb7ff39fbbcffa4d7928dc8440f, type: 3}
+  m_Name: GameSettings
+  m_EditorClassIdentifier: 
+  bowling:
+    deliveries:
+    - {fileID: 11400000, guid: e1918a701f1ec6417de9ea3f9b10a266, type: 2}
+    wideChance: 0.07
+    noBallChance: 0.04
+    wideLine: 1.25
+    wideLimitOff: 0.89
+    wideLimitLeg: 0.6

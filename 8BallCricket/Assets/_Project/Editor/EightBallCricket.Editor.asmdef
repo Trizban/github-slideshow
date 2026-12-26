@@ -1,0 +1,7 @@
+{
+    "name": "EightBallCricket.Editor",
+    "rootNamespace": "EightBallCricket.EditorTools",
+    "references": ["EightBallCricket.Runtime"],
+    "includePlatforms": ["Editor"],
+    "autoReferenced": true
+}
